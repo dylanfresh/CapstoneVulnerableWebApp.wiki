@@ -1,4 +1,4 @@
-# System, Development, and Security Information
+# Architecture and Technologies
 * System Design
 * Developer Setup & Project Conventions 
 * Decision Log

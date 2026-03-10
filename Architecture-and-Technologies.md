@@ -7,6 +7,7 @@
 * Security & Privacy 
 
 ## System Design
+See the artifacts section of our Web Security Design Document here for specific [wireframes showing our system design](https://drive.google.com/file/d/1xDq4LMFZpe_3N7IlZjQURlF1YqMypnWu/view?usp=sharing). 
 
 ## Developer Setup & Project Conventions 
 Start a virtual environment in visual studio code. Run the run_servers.py to view the website. See more specific information in the User Guide. 

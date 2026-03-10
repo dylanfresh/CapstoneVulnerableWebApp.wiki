@@ -8,4 +8,4 @@ _Please note: These instructions are informed by our design ideas, but many of t
 5. Review mitigations: Navigate to the review mitigations button towards the bottom of the module to see relevant information such as updated code snippets, best practices, and changed configurations that would help mitigate such vulnerabilities. 
 6. Download history: Navigate to the download history button to the right of the review mitigations button to get a PDF copy of the logs, code snippets, and mitigations provided throughout the module.
 
-For more detailed user instructions, see our official User Guide linked here: [User Guide](https://docs.google.com/document/d/1VI7dyJId03Hk8Jnw_G2CW_pyP339HuhsZ51LVobCUZ4/edit?usp=sharing)
+For more detailed user instructions, see our official User Guide linked here: [User Guide](https://drive.google.com/file/d/1tns1P9CJDe7P93xE_VU3_jXkz8RTJ5hl/view?usp=sharing)
